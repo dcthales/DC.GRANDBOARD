@@ -18,7 +18,7 @@ const YEARS_KEY = "grandboard_years_v4";
 const EXTRA_CATEGORIES_KEY = "grandboard_extra_categories_v4";
 
 // Supabase
-const TABLE_NAME = "Entries";
+const TABLE_NAME = "entries";
 const BUCKET_NAME = "images";
 
 // =====================
